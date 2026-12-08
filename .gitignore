@@ -1,0 +1,11 @@
+# Intune package outputs
+*.intunewin
+
+# Logs
+Logs/
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
